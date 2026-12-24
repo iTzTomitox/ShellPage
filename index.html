@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu Shell</title>
+  <meta name="description" content="Pedí online y retirá sin filas en la estación.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="marca" href="#/" aria-label="Menu Shell, ir al inicio">
+      <img class="marca__logo" src="assets/icons/logo.svg" alt="" width="96" height="89">
+      <span class="marca__nombre">Menu Shell</span>
+      <span class="marca__bajada">Pedi online, retira sin filas.</span>
+    </a>
+    <a class="pill pill--rojo header__pedido" href="#/pedido"><span class="solo-desktop">Tu pedido</span><span class="solo-mobile">Pedido</span> (<span data-contador>0</span>)</a>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+  <noscript><p style="padding:32px">Activá JavaScript para ver el menú.</p></noscript>
+
+  <footer class="footer">
+    <img class="footer__logo" src="assets/icons/logo.svg" alt="Shell" width="96" height="89">
+    <div class="footer__col footer__programa">
+      <h2>Programa Shell Box</h2>
+      <p>El programa</p>
+      <p>Preguntas Frecuentes</p>
+      <p>Politica de Privacidad</p>
+      <p>Politica de Cookies</p>
+    </div>
+    <div class="footer__col"><h2>Legales</h2></div>
+    <div class="footer__col footer__redes">
+      <h2>Seguinos</h2>
+      <div class="footer__iconos">
+        <img src="assets/icons/instagram.svg" alt="Instagram" width="32" height="32">
+        <img src="assets/icons/tiktok.svg" alt="TikTok" width="28" height="32">
+        <img src="assets/icons/facebook.svg" alt="Facebook" width="32" height="32">
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
